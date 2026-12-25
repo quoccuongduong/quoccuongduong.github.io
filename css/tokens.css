@@ -1,0 +1,84 @@
+/* ==========================================================================
+   SCIENCEFOLIO — tokens.css
+   The only file most people need to edit. Three decisions:
+   1) TYPE PACK   → set PACK in js/theme.js ('grotesk' default, or 'serif')
+   2) ACCENT      → uncomment one line below (or write your own hex)
+   3) COLORS      → paper / ink, if you want a different neutral
+   ========================================================================== */
+
+:root {
+  /* ---- neutrals ------------------------------------------------------- */
+  --paper: #CDB8A6;
+  --ink: #0F4454;
+  --surface: #DBCBC1;
+  --chrome-bg: var(--ink);
+  --chrome-text: var(--paper);
+  --clay: #A56F54;
+  --sage: #6D887D;
+  --ochre: #B88A56;
+
+  /* ---- 2) ACCENT ------------------------------------------------------
+     Use shades of the beige and deep-teal palette in both themes.          */
+  --accent-light: #5B3D32;
+  --accent-dark: #E0CFC5;
+  /* --accent-light: #2545d3;  --accent-dark: #8aa2ff;   cobalt  */
+  /* --accent-light: #1e6f50;  --accent-dark: #6fd1a8;   forest  */
+  /* --accent-light: #b4552d;  --accent-dark: #f0a07c;   rust    */
+  /* --accent-light: #6d28d9;  --accent-dark: #b99bff;   violet  */
+  --accent: var(--accent-light);
+
+  /* ---- 1) TYPE PACK 01 · GROTESK (default, STEM) ---------------------- */
+  --font-display: 'Montserrat', system-ui, sans-serif;
+  --font-body: 'Open Sans', system-ui, sans-serif;
+  --font-label: 'Open Sans', system-ui, sans-serif;
+  --font-statement: var(--font-body);
+  --display-weight: 800;      /* name and page titles */
+  --display-tracking: -0.04em;
+  --display-leading: 0.95;
+  --head-weight: 700;         /* section headings */
+  --head-tracking: -0.03em;
+  --title-weight: 600;        /* entry, column and chapter titles */
+  --title-tracking: -0.015em;
+  --emph-weight: 700;
+  --emph-style: normal;
+  --label-transform: none;
+  --label-tracking: 0.04em;
+
+  /* ---- layout --------------------------------------------------------- */
+  --rule: 2px solid var(--ink);
+  --edge: clamp(20px, 5vw, 56px);
+  --wide: 960px;
+  --measure: 64ch;
+}
+
+/* ---- 1) TYPE PACK 02 · SERIF (social science & humanities) -------------
+   Activate by setting PACK = 'serif' in js/theme.js                       */
+html[data-pack="serif"] {
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-statement: 'Fraunces', Georgia, serif;
+  --font-label: 'Archivo', system-ui, sans-serif;
+  --display-weight: 600;
+  --display-tracking: -0.015em;
+  --display-leading: 1;
+  --head-weight: 600;
+  --head-tracking: -0.015em;
+  --title-weight: 500;
+  --title-tracking: -0.005em;
+  --emph-weight: 600;
+  --emph-style: italic;
+  --label-transform: uppercase;
+  --label-tracking: 0.1em;
+}
+
+/* ---- dark mode (toggle in the navigation) ------------------------------ */
+html[data-theme="dark"] {
+  --paper: #104655;
+  --ink: #CAB5A7;
+  --surface: #1C5967;
+  --chrome-bg: #082F38;
+  --chrome-text: var(--ink);
+  --clay: #C88E71;
+  --sage: #9DB4A8;
+  --ochre: #D5B579;
+  --accent: var(--accent-dark);
+}

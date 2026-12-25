@@ -1,0 +1,191 @@
+<!doctype html>
+<!-- Type pack (grotesk or serif) is set once, in js/theme.js. -->
+<html lang="en" class="section-deck">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cuong · Medicinal Chemist and Biochemist</title>
+<meta name="description" content="Academic homepage of Quoc Cuong Duong — medicinal chemistry and structural biochemistry.">
+<link rel="icon" href="images/favicon.svg?v=4" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Load the font families used by both type packs. -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Montserrat:wght@700;800&family=Open+Sans:wght@300;400;600;700&display=swap">
+<link rel="stylesheet" href="css/tokens.css?v=5">
+<link rel="stylesheet" href="css/site.css?v=93">
+<link rel="stylesheet" href="css/protein-animation.css?v=2">
+<script src="js/theme.js?v=7"></script>
+</head>
+<body class="deck-page home-page">
+
+<nav class="nav" aria-label="Main">
+  <a class="nav-name" href="index.html"><span>scientist | coffeeholic | cat lover</span></a>
+  <div class="nav-links">
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="about.html">About</a>
+    <a href="research.html">Research</a>
+    <a href="work.html">Publication</a>
+    <a href="#contact">Get in touch</a>
+    <button type="button" class="toggle" data-theme-toggle aria-pressed="false"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 1.5a6.5 6.5 0 0 0 0 13z" fill="currentColor"/></svg><span data-theme-label>Dark</span></button>
+  </div>
+</nav>
+
+<main class="slide-deck">
+  <!-- ============ HERO ============ -->
+  <header class="hero deck-slide" aria-label="Home">
+    <div class="hero-content">
+      <h1><span class="name-nickname">I'm Cuong (Steven)</span><span class="name-full">Quoc Cuong Duong</span></h1>
+      <p class="kicker">Medicinal Chemistry and Structural Biochemistry · Melbourne</p>
+      <hr class="short-rule">
+      <p class="statement">Building interpretable drug-discovery platforms to <strong>translate molecular structure into therapies.</strong></p>
+      <div class="btn-row hero-actions">
+        <a class="btn" href="research.html">See my research</a>
+        <a class="btn btn-line" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <figure class="hero-protein">
+      <div class="hero-protein__animation" data-theme-frames data-theme-light-src="images/protein-frames-hd-30fps/light-" data-theme-dark-src="images/protein-frames-hd-30fps/dark-" aria-hidden="true">
+        <div class="hero-protein__frames"></div>
+      </div>
+      <figcaption class="hero-protein__legend">
+        <strong>Solved structure of my DENV2 protease</strong>
+        <span class="hero-protein__legend-items">
+          <span class="hero-protein__label--ns2b">NS2B<span class="hero-protein__sr-only"> (beige)</span></span>
+          <span class="hero-protein__label--ns3">NS3<span class="hero-protein__sr-only"> (cyan)</span></span>
+          <span class="hero-protein__label--triad">catalytic triad<span class="hero-protein__sr-only"> (blue)</span></span>
+        </span>
+      </figcaption>
+    </figure>
+    <div class="hero-footer">
+      <div class="hero-marquee">
+        <div class="hero-marquee__track">
+          <ul class="hero-marquee__set">
+            <li>drug discovery</li>
+            <li>protein engineering</li>
+            <li>X-ray crystallography</li>
+            <li>NMR</li>
+            <li>fragment-based drug discovery</li>
+            <li>structure-based drug design</li>
+            <li>molecular docking</li>
+            <li>pharmacophore modelling</li>
+            <li>QSAR</li>
+            <li>molecular dynamics simulation</li>
+          </ul>
+          <ul class="hero-marquee__set" aria-hidden="true">
+            <li>drug discovery</li>
+            <li>protein engineering</li>
+            <li>X-ray crystallography</li>
+            <li>NMR</li>
+            <li>fragment-based drug discovery</li>
+            <li>structure-based drug design</li>
+            <li>molecular docking</li>
+            <li>pharmacophore modelling</li>
+            <li>QSAR</li>
+            <li>molecular dynamics simulation</li>
+          </ul>
+        </div>
+      </div>
+      <div class="btn-row hero-cv">
+        <a class="btn btn-line" href="files/cv.pdf?v=2">View CV</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ WHAT I WORK ON ============ -->
+  <section class="section deck-slide" aria-labelledby="work-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="work-h">What I work on</h2>
+        <hr class="short-rule">
+      </div>
+      <div class="work-controls"><button type="button" class="work-rotation" aria-controls="work-areas" hidden>Pause rotation</button></div>
+      <div class="cols3" id="work-areas">
+        <article class="col">
+          <details class="work-area">
+            <summary><h3>Structure-based drug discovery</h3></summary>
+            <div class="work-area__content">
+              <p>I develop platforms and run hit-screening campaigns, using target structures to identify hit compounds and generate insights for drug design.</p>
+              <div class="tags"><span class="tag">NMR</span><span class="tag">Crystallography</span></div>
+            </div>
+          </details>
+        </article>
+        <article class="col">
+          <details class="work-area">
+            <summary><h3>Fragment-based drug discovery</h3></summary>
+            <div class="work-area__content">
+              <p>I evaluate fragment hits using structural analysis and interpret their structure–activity relationships (SAR).</p>
+              <div class="tags"><span class="tag">Fragments</span><span class="tag">SAR</span></div>
+            </div>
+          </details>
+        </article>
+        <article class="col">
+          <details class="work-area">
+            <summary><h3>Computational medicinal chemistry</h3></summary>
+            <div class="work-area__content">
+              <p>I use docking, pharmacophores, QSAR and property prediction to prioritise compounds for experimental testing.</p>
+              <div class="tags"><span class="tag">Pharmacophore Modelling</span><span class="tag">Docking</span><span class="tag">QSAR</span></div>
+            </div>
+          </details>
+        </article>
+      </div>
+      <p class="more"><a href="research.html"><span>Research subjects and tools →</span></a></p>
+    </div>
+  </section>
+
+  <!-- ============ SELECTED PUBLICATIONS ============ -->
+  <section class="section tint deck-slide" aria-labelledby="sel-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="sel-h">Selected publications</h2>
+        <hr class="short-rule">
+      </div>
+      <div class="entries">
+        <article class="entry">
+          <p class="when">2025 · Review</p>
+          <h3><a href="https://doi.org/10.2174/0109298673343582241229131338">Achievements and approaches in the search for small-molecule dengue NS2B/NS3 inhibitors</a></h3>
+          <p>Current Medicinal Chemistry</p>
+        </article>
+        <article class="entry">
+          <p class="when">2026 · Book chapter</p>
+          <h3><a href="https://doi.org/10.1039/9781837070206-00001">A Perspective on the Application of Machine Learning and Deep Learning in the Drug Discovery Pipeline</a></h3>
+          <p>Royal Society of Chemistry, Vol. 87 · Chapter 1, pp. 1–38</p>
+        </article>
+        <article class="entry">
+          <p class="when">2023 · Article</p>
+          <h3><a href="https://doi.org/10.1021/acsomega.2c07259">Exploration of SARS-CoV-2 Mpro noncovalent natural inhibitors using structure-based approaches</a></h3>
+          <p>ACS Omega</p>
+        </article>
+      </div>
+      <p class="more"><a href="work.html"><span>All publications →</span></a></p>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section deck-slide" id="contact" aria-labelledby="contact-h">
+    <div class="wrap" style="text-align:center">
+      <div class="section-head" style="margin-bottom:20px">
+        <h2 id="contact-h">Get in touch</h2>
+        <hr class="short-rule">
+      </div>
+      <p class="prose">I'm always open to a chat about drug discovery, structural biology, computational medicinal chemistry, and anything interesting</p>
+      <div class="btn-row">
+        <a class="btn" href="mailto:quoc.duong@monash.edu">quoc.duong@monash.edu</a>
+        <a class="btn btn-line" href="https://www.linkedin.com/in/dqcuong/">LinkedIn</a>
+        <a class="btn btn-line" href="https://scholar.google.com/citations?user=E8tJwLUAAAAJ&amp;hl=en">Google Scholar</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <a href="index.html">© 2026 Cuong (Steven) Quoc Cuong Duong · Melbourne, Australia</a>
+  <button type="button" class="toggle" data-theme-toggle aria-pressed="false"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 1.5a6.5 6.5 0 0 0 0 13z" fill="currentColor"/></svg><span data-theme-label>Dark</span></button>
+  <a href="https://github.com/tuannguyen8390/sciencefolio" rel="noopener">Built with Sciencefolio</a>
+</footer>
+
+<nav class="slide-dots" aria-label="Slide navigation"></nav>
+<script src="js/slide-deck.js?v=23" defer></script>
+<script src="js/rotating-details.js?v=1" defer></script>
+
+</body>
+</html>
