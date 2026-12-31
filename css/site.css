@@ -1936,6 +1936,13 @@ body.deck-page.work-page .deck-work-list .work-period.deck-slide {
   gap: clamp(16px, 2vw, 28px);
   padding: clamp(100px, 14vh, 130px) var(--edge) clamp(72px, 10vh, 96px);
 }
+/* At mid widths the fixed year dots on the right edge would sit over the
+   filter buttons; reserve a gutter for them. */
+@media (min-width: 721px) and (max-width: 1400px) {
+  body.deck-page.work-page .deck-work-list .work-period.deck-slide {
+    padding-right: 88px;
+  }
+}
 body.deck-page.work-page .deck-work-list .work-period.deck-slide[hidden],
 body.deck-page.work-page .deck-work-list .work-period .year-group[hidden] {
   display: none;
