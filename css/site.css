@@ -513,13 +513,6 @@ html[data-theme="dark"] .home-page .hero .kicker { color: var(--accent-dark); }
   margin: 0;
 }
 .statement strong { font-weight: var(--emph-weight); font-style: var(--emph-style); color: var(--accent); }
-.hero-tagline {
-  margin: 14px 0 0;
-  font-family: var(--font-body);
-  font-size: clamp(16px, 1.6vw, 20px);
-  font-weight: 600;
-  line-height: 1.4;
-}
 .hero-availability {
   margin: 18px 0 0;
   font-family: var(--font-label);
@@ -2365,11 +2358,7 @@ body.deck-page .slide-deck .deck-slide.deck-slide--covered {
     line-height: 1.45;
   }
   body.deck-page .slide-dots {
-    top: auto;
-    right: 50%;
-    bottom: 44px;
-    flex-direction: row;
-    transform: translateX(50%);
+    display: none;
   }
   .slide-dots button {
     background: var(--paper);
