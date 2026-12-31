@@ -2,7 +2,7 @@
 
 A four-page research portfolio based on Sciencefolio, using plain HTML, CSS and JavaScript. No build step is required.
 
-This folder is the version 1.6 deployment export for quoccuongduong.github.io.
+This folder is the version 1.7 deployment export for quoccuongduong.github.io.
 
 ## Pages and assets
 
