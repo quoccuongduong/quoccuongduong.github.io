@@ -1,0 +1,114 @@
+/* ==========================================================================
+   SCIENCEFOLIO — page-loader.css
+   Home-page coffee loading screen. Loaded only by index.html.
+   ========================================================================== */
+
+.page-loading body > :not(.page-loader) { visibility: hidden; }
+.page-loader {
+  position: fixed;
+  z-index: 1000;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  padding: 24px;
+  color: var(--ink);
+  text-align: center;
+  isolation: isolate;
+}
+.page-loader::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: var(--paper);
+  transition: transform 600ms ease-in-out;
+}
+.page-loader.is-exiting { pointer-events: none; }
+.page-loader.is-exiting::before { transform: translateX(100%); }
+.page-loader.is-exiting .page-loader__message,
+.page-loader.is-exiting .page-loader__progress,
+.page-loader.is-exiting .page-loader__continue {
+  opacity: 0;
+}
+.page-loader__art {
+  width: min(160px, 45vw);
+  height: auto;
+  overflow: visible;
+  transition: transform 600ms ease-in-out, opacity 250ms ease;
+}
+.page-loader.is-exiting .page-loader__art {
+  transform: scale(.3);
+  opacity: 0;
+}
+.page-loader.is-exiting .page-loader__art.is-tracking { opacity: 1; }
+.page-loader__filter { transition: opacity 200ms ease; }
+.page-loader.is-exiting .page-loader__filter,
+.page-loader.is-exiting .page-loader__drop { opacity: 0; animation: none; }
+.page-loader__outline {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.page-loader__coffee,
+.page-loader__drop { fill: var(--coffee); }
+.page-loader__drop {
+  opacity: 0;
+}
+.page-loader.is-dripping .page-loader__drop {
+  animation: page-coffee-drop var(--drip-duration, 2s) linear infinite;
+}
+.page-loader.is-dripping .page-loader__drop--second {
+  animation-delay: var(--drip-quarter, -.5s);
+}
+.page-loader.is-dripping .page-loader__drop--third {
+  animation-delay: var(--drip-half, -1s);
+}
+.page-loader.is-dripping .page-loader__drop--fourth {
+  animation-delay: var(--drip-three-quarters, -1.5s);
+}
+.page-loader__coffee {
+  transform-box: fill-box;
+  transform-origin: center bottom;
+  transform: scaleY(var(--coffee-fill, 0));
+  transition: transform 200ms linear;
+}
+.page-loader__message {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(16px, 2.5vw, 20px);
+  font-weight: var(--head-weight);
+}
+.page-loader__progress {
+  margin-top: -12px;
+  font-family: var(--font-label);
+  font-size: 13px;
+  font-weight: 600;
+}
+.page-loader__continue {
+  border: var(--rule);
+  padding: 10px 16px;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.page-loader__continue:hover { background: var(--ink); color: var(--paper); }
+@keyframes page-coffee-drop {
+  0% { opacity: 0; transform: translateY(0); }
+  12% { opacity: 1; }
+  70% { opacity: 1; transform: translateY(55px); }
+  75%, 100% { opacity: 0; transform: translateY(55px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .page-loader.is-dripping .page-loader__drop { animation: none; }
+  .page-loader__coffee { transition: none; }
+  .page-loader::before,
+  .page-loader__art,
+  .page-loader__filter { transition: none; }
+}
