@@ -29,7 +29,7 @@ This site is plain HTML/CSS/JavaScript with no build step, so GitHub Pages can s
 3. In the repository, go to **Settings → Pages → Build and deployment → Deploy from a branch**, choose `main` and `/ (root)`, then **Save**.
 4. Wait one to two minutes, then open <https://quoccuongduong.github.io/>.
 
-The included `.nojekyll` stops GitHub Pages from ignoring files or folders. There is no build command and no publish-directory setting for GitHub Pages; `index.html` at the repository root is the home page. The same files also work on Netlify (no build command, publish directory `.`; see `netlify.toml`).
+The included `.nojekyll` stops GitHub Pages from ignoring files or folders. There is no build command and no publish-directory setting for GitHub Pages; `index.html` at the repository root is the home page.
 
 Review the CV and other content before publishing: deployed files are public. After updating the CV, update the version in both CV links to avoid serving an older cached copy.
 
