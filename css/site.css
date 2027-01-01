@@ -659,7 +659,7 @@ html[data-theme="dark"] .hero-protein__label--triad { color: #91b9ff; }
   align-self: stretch;
   margin: clamp(20px, 4vh, 36px) calc(-1 * var(--edge)) 0;
   overflow: hidden;
-  padding: clamp(14px, 2.2vh, 22px) 0;
+  padding: clamp(7px, 1.1vh, 11px) 0;
   background: var(--ink);
   color: var(--paper);
 }
@@ -676,7 +676,7 @@ html[data-theme="dark"] .hero-protein__label--triad { color: #91b9ff; }
   padding: 0;
   list-style: none;
   font-family: var(--font-display);
-  font-size: clamp(22px, 2.4vw, 40px);
+  font-size: clamp(11px, 1.2vw, 20px);
   font-weight: var(--display-weight);
   letter-spacing: -0.02em;
   white-space: nowrap;
@@ -687,9 +687,9 @@ html[data-theme="dark"] .hero-protein__label--triad { color: #91b9ff; }
 }
 .hero-marquee__set li::after {
   display: inline-block;
-  width: 10px;
-  height: 10px;
-  margin: 0 clamp(20px, 2.4vw, 40px);
+  width: 5px;
+  height: 5px;
+  margin: 0 clamp(10px, 1.2vw, 20px);
   background: var(--ochre);
   content: "";
 }
@@ -2473,6 +2473,8 @@ body.deck-page .slide-deck .deck-slide.deck-slide--covered {
     animation: none;
   }
   .hero-marquee__set {
+    flex: 0 1 100%;
+    min-width: 0;
     flex-wrap: wrap;
     justify-content: center;
     white-space: normal;
@@ -2481,7 +2483,7 @@ body.deck-page .slide-deck .deck-slide.deck-slide--covered {
     display: none;
   }
   .hero-marquee__set li {
-    white-space: nowrap;
+    white-space: normal;
   }
 }
 
@@ -2552,8 +2554,24 @@ body.deck-page .slide-deck .deck-slide.deck-slide--covered {
   }
   body.deck-page.home-page .hero-footer .hero-marquee {
     margin-top: 12px;
-    padding-block: 10px;
+    padding-block: 5px;
   }
+}
+
+@media (max-width: 720px) {
+  body.deck-page.home-page .hero-footer .hero-marquee {
+    padding-block: clamp(8.4px, 1.32vh, 13.2px);
+  }
+  .hero-marquee__set { font-size: clamp(13.2px, 1.44vw, 24px); }
+  .hero-marquee__set li::after {
+    width: 6px;
+    height: 6px;
+    margin-inline: clamp(12px, 1.44vw, 24px);
+  }
+}
+
+@media (max-width: 720px) and (orientation: landscape) and (max-height: 700px) {
+  body.deck-page.home-page .hero-footer .hero-marquee { padding-block: 6px; }
 }
 
 @media (max-width: 720px) and (orientation: portrait) {
